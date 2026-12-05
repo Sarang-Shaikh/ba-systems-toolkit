@@ -19,8 +19,8 @@
 | Cold | Replied, need not confirmed | Need confirmed |
 | Warm | Need confirmed, engaging | Quote or proposal sent |
 | Proposal | Offer sent | Accepted or declined |
-| Won | Sale agreed | |
-| Lost | Declined or silent 30 days | |
+| Won | Sale agreed | Terminal stage |
+| Lost | Declined or silent 30 days | Terminal stage. Can be reopened |
 
 ### Views
 
