@@ -24,7 +24,7 @@
 | Order line | supply_type | Enum | Y | Stocked or made to order | stocked, made_to_order | Product master | Daily |
 | Order line | promised_date | Date | Y | Date given to the customer at purchase | 2027-01-20 | Order management | Real time |
 | Order line | expected_date | Date | N | Current best estimate | 2027-02-03 | Supply planning | Daily |
-| Shipment | carrier | String | N | Carrier name | | Warehouse management | Hourly |
+| Shipment | carrier | String | N | Carrier name | Regional Couriers | Warehouse management | Hourly |
 | Shipment | hold_reason | Enum | N | Why a shipment is paused | payment, address, stock, damage | Warehouse management | Hourly |
 | Tracking event | status | Enum | Y | Normalised status | see section 3 | Carrier aggregator | Real time |
 
@@ -34,12 +34,12 @@ Many systems, 1 customer-facing vocabulary.
 
 | Customer status | Order system | Warehouse | Carrier | Customer sees |
 |---|---|---|---|---|
-| confirmed | NEW, RELEASED | | | We have your order |
-| in_production | ON_ORDER | | | Being made. Next update by [date] |
-| in_transit_to_dc | SHIPPED_VENDOR | INBOUND | | On its way to our warehouse |
-| ready_to_dispatch | ALLOCATED | PICKED, PACKED | | Preparing for delivery |
-| out_for_delivery | | DISPATCHED | IN_TRANSIT, OUT_FOR_DELIVERY | On its way to you |
-| delivered | COMPLETE | | DELIVERED | Delivered |
+| confirmed | NEW, RELEASED | n/a | n/a | We have your order |
+| in_production | ON_ORDER | n/a | n/a | Being made. Next update by [date] |
+| in_transit_to_dc | SHIPPED_VENDOR | INBOUND | n/a | On its way to our warehouse |
+| ready_to_dispatch | ALLOCATED | PICKED, PACKED | n/a | Preparing for delivery |
+| out_for_delivery | n/a | DISPATCHED | IN_TRANSIT, OUT_FOR_DELIVERY | On its way to you |
+| delivered | COMPLETE | n/a | DELIVERED | Delivered |
 | on_hold | HOLD | HOLD | EXCEPTION | Action needed, with reason |
 
 ## 4. Derived fields
