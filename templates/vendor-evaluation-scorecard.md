@@ -12,7 +12,7 @@ A vendor that fails any constraint is out, whatever its score.
 | 2 | ERP stays the system of record for products and prices | Pass | Pass | Pass | Pass |
 | 3 | Supports our existing loyalty scheme | Pass | Fail | Pass | Pass |
 | 4 | Documented open API | Pass | Pass | Pass | Fail |
-| | **Result** | **In** | **Out** | **Out** | **Out** |
+| All | **Result** | **In** | **Out** | **Out** | **Out** |
 
 ## 2. Weighted criteria
 
@@ -26,7 +26,7 @@ Score 1 to 5. Weighted score = score x weight.
 | Total cost over 3 years | 20% | 3 | 0.60 | Per-site licence is the main driver |
 | Vendor stability and support | 10% | 4 | 0.40 | Regional support hours |
 | Security and compliance | 10% | 4 | 0.40 | Certification evidence supplied |
-| **Total** | **100%** | | **3.85** | |
+| **Total** | **100%** | 3.8 average | **3.85** | Proceed, subject to section 3 |
 
 ## 3. Commercial traps to check
 
@@ -42,28 +42,28 @@ Score 1 to 5. Weighted score = score x weight.
 
 | Area | In vendor estimate | Hours | Comment |
 |---|---|---|---|
-| Product and price sync | Yes | 80 | |
-| Order submission | Yes | 120 | |
-| Payment | Yes | 60 | |
+| Product and price sync | Yes | 80 | - |
+| Order submission | Yes | 120 | - |
+| Payment | Yes | 60 | - |
 | Customer identification | No | 0 | Gap. Required for loyalty |
 | Loyalty earn and burn | No | 0 | Gap |
 | Testing | Yes | 40 | Reduced from 100 in v1. Challenge |
-| **Total** | | **300** | 2 capability gaps |
+| **Total** | 4 of 6 areas | **300** | 2 capability gaps |
 
 Figures are a worked example.
 
 ## 5. Exit readiness
 
-Ask this of the incumbent and of the new vendor.
+Ask this of the incumbent and of the new vendor. Worked example below.
 
 | Artefact | Who holds it | Risk if withheld |
 |---|---|---|
-| Source code | | Cannot change the product |
-| Signing keys and certificates | | Cannot release app updates |
-| Container images and package registries | | Cannot rebuild |
-| Infrastructure definitions | | Cannot redeploy |
-| Hardcoded addresses and secrets | | Breaks on migration |
-| Operational knowledge | | Single person dependency |
+| Source code | Incumbent vendor repository | Cannot change the product |
+| Signing keys and certificates | Incumbent vendor | Cannot release app updates |
+| Container images and package registries | Incumbent vendor cloud account | Cannot rebuild |
+| Infrastructure definitions | Shared: client owns the accounts, vendor holds the templates | Cannot redeploy |
+| Hardcoded addresses and secrets | Embedded in 4 infrastructure stacks | Breaks on migration |
+| Operational knowledge | 1 named engineer at the vendor | Single person dependency |
 
 Keep an ownership map with a confidence rating per artefact and update it weekly during a transition.
 
