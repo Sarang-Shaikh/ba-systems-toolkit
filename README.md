@@ -1,11 +1,11 @@
 # :toolbox: BA and Systems Toolkit
 
 ![Status](https://img.shields.io/badge/status-active-0F766E?style=flat-square)
-![Resources](https://img.shields.io/badge/resources-25-2563EB?style=flat-square)
+![Resources](https://img.shields.io/badge/resources-24-2563EB?style=flat-square)
 ![Evals](https://img.shields.io/badge/evals-9%20files-7C3AED?style=flat-square)
 ![Worked examples](https://img.shields.io/badge/worked%20examples-every%20file-475569?style=flat-square)
 
-A working library for Technical Business and Systems Analysts on platform, payments, loyalty, integration and AI delivery. 25 resources in 4 folders. Every file is filled with a worked example, so you can see what good looks like before you replace it with your own.
+A working library for Technical Business and Systems Analysts on platform, payments, loyalty, integration and AI delivery. 24 resources in 4 folders. Every file is filled with a worked example, so you can see what good looks like before you replace it with your own.
 
 ## Start here
 
@@ -33,7 +33,7 @@ A working library for Technical Business and Systems Analysts on platform, payme
 | [Acceptance criteria for AI](evals/acceptance-criteria-for-ai.md) | Pattern, 12 worked criteria, definition of ready and done |
 | [Red team checklist](evals/red-team-checklist.md) | 30 probes in 6 groups, including indirect prompt injection |
 
-## :clipboard: templates/ (11)
+## :clipboard: templates/ (10)
 
 | File | Solves |
 |---|---|
