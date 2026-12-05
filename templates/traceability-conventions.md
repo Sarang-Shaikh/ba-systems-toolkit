@@ -25,10 +25,10 @@ Verbal confirmations are valid. They are not the same as written ones, especiall
 | ID | Statement | Tag | Source | Owner | Due |
 |---|---|---|---|---|---|
 | R-01 | Templates are stored in the document library | [C] amber | Ops SME, workshop 3 | BA | Written confirmation by 12 Dec |
-| R-02 | The case manager is the system of record for status | [C] green | Solution overview v2.1, s4.2 | | |
+| R-02 | The case manager is the system of record for status | [C] green | Solution overview v2.1, s4.2 | - | - |
 | R-03 | Identifier is derived from the email subject line | [I] | Pattern seen in 12 of 14 sample emails | Tech lead | 10 Dec |
-| R-04 | Retention period for drafts | [TBC] | | Compliance | 15 Dec |
-| R-05 | Non-partner accounts do not trigger data cleansing | [C] green | Business rules v3, rule 7 | | |
+| R-04 | Retention period for drafts | [TBC] | - | Compliance | 15 Dec |
+| R-05 | Non-partner accounts do not trigger data cleansing | [C] green | Business rules v3, rule 7 | - | - |
 
 ## 4. Rules
 
