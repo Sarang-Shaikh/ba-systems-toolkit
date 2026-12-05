@@ -25,10 +25,10 @@ flowchart LR
 | 2 | Authority form signed | Client | E-sign | 10 min | 3 days | Form sent to wrong signatory |
 | 3 | Request to bank | Integrations | Email | 10 min | 0 | Manual, no tracking |
 | 4 | Bank confirmation | Bank | Email | 5 min | 8 days | Outside our control. No SLA |
-| 5 | Technical setup | Integrations | Admin console | 30 min | 1 day | |
-| 6 | Test feed | Integrations | Data sync tool | 20 min | 1 day | |
+| 5 | Technical setup | Integrations | Admin console | 30 min | 1 day | None noted |
+| 6 | Test feed | Integrations | Data sync tool | 20 min | 1 day | None noted |
 | 7 | Go live | Customer success | CRM | 10 min | 0 | Client not always told |
-| | **Total** | | | **100 min** | **14 days** | |
+| All | **Total** | All | All | **100 min** | **14 days** | - |
 
 Touch time is 100 minutes. Elapsed time is 14 days. 57% of the wait is step 4.
 
@@ -61,13 +61,13 @@ R = does the work. A = accountable, 1 per row. C = consulted. I = informed.
 
 | Activity | Sales | Customer success | Integrations | Support | Client | Bank |
 |---|---|---|---|---|---|---|
-| Handover with complete details | R, A | I | C | | | |
-| Authority form | I | A | C | | R | |
-| Request to bank | | I | R, A | | | C |
-| Bank confirmation | | I | A | | | R |
-| Technical setup and test | | I | R, A | C | | |
-| Go-live notice | I | R, A | C | I | I | |
-| Weekly status update | I | I | R, A | I | | |
+| Handover with complete details | R, A | I | C | - | - | - |
+| Authority form | I | A | C | - | R | - |
+| Request to bank | - | I | R, A | - | - | C |
+| Bank confirmation | - | I | A | - | - | R |
+| Technical setup and test | - | I | R, A | C | - | - |
+| Go-live notice | I | R, A | C | I | I | - |
+| Weekly status update | I | I | R, A | I | - | - |
 
 ## 6. RACI checks
 
