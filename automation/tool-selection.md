@@ -4,7 +4,7 @@
 
 ## 1. At a glance
 
-| | Zapier | n8n | Airtable | Make |
+| Aspect | Zapier | n8n | Airtable | Make |
 |---|---|---|---|---|
 | What it is | Hosted trigger and action automation | Workflow engine, cloud or self-hosted | Database with views, forms and built-in automations | Hosted visual scenario builder |
 | Best at | Connecting SaaS apps fast | Complex logic, AI agents, data control | Being the operational data store | Branching scenarios at lower cost per step |
@@ -37,7 +37,7 @@ Score 1 to 5. Worked example: AI triage for a shared support inbox, 350 emails a
 | Speed to first version | 15% | 5 | 3 | 4 |
 | Cost at 10,000 runs a month | 20% | 2 | 5 | 4 |
 | Team can maintain it | 20% | 5 | 3 | 4 |
-| **Weighted total** | | **3.05** | **4.30** | **3.60** |
+| **Weighted total** | 100% | **3.05** | **4.30** | **3.60** |
 
 ## 4. Common combinations
 
