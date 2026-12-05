@@ -62,7 +62,7 @@ Cover each of these for every Must requirement:
 | Date | Planned | Run | Passed | Failed | Blocked | Pass rate | Open S1 | Open S2 |
 |---|---|---|---|---|---|---|---|---|
 | 3 Feb | 12 | 12 | 12 | 0 | 0 | 100% | 0 | 0 |
-| 4 Feb | 24 | 22 | 20 | 1 | 1 | 91% | 0 | 1 |
+| 4 Feb | 24 | 22 | 20 | 2 | 2 | 91% | 0 | 1 |
 | 6 Feb | 36 | 36 | 34 | 2 | 0 | 94% | 0 | 0 |
 | 12 Feb | 40 | 40 | 39 | 1 | 0 | 98% | 0 | 0 |
 
