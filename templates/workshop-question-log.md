@@ -17,18 +17,18 @@ Blocking build today: 3 (Q-07, Q-15, Q-19).
 
 | ID | Area | Question | Status | Answer or gap | Source | Owner | Due | Blocks |
 |---|---|---|---|---|---|---|---|---|
-| Q-01 | Process | How many emails arrive per day? | ANSWERED | 350 average, 600 peak on Mondays | Ops report, Oct | | | |
-| Q-02 | Process | How many request types exist? | ANSWERED | 9 | Process narrative v2 | | | |
-| Q-03 | Process | What is the current handling time? | ANSWERED | 6 minutes average | Ops SME, workshop 1 | | | |
-| Q-07 | Data | How is the customer identifier derived from an email? | OPEN | No rule documented | | Tech lead | 10 Dec | Document search, CRM lookup |
+| Q-01 | Process | How many emails arrive per day? | ANSWERED | 350 average, 600 peak on Mondays | Ops report, Oct | - | - | - |
+| Q-02 | Process | How many request types exist? | ANSWERED | 9 | Process narrative v2 | - | - | - |
+| Q-03 | Process | What is the current handling time? | ANSWERED | 6 minutes average | Ops SME, workshop 1 | - | - | - |
+| Q-07 | Data | How is the customer identifier derived from an email? | OPEN | No rule documented | - | Tech lead | 10 Dec | Document search, CRM lookup |
 | Q-08 | Data | Can we get 200 redacted sample emails? | PARTIAL | 80 received. 120 pending privacy review | Data request 3 | Ops lead | 12 Dec | Eval set |
-| Q-11 | Systems | Which system is the record for case status? | ANSWERED | Case manager | Solution overview v2.1 | | | |
+| Q-11 | Systems | Which system is the record for case status? | ANSWERED | Case manager | Solution overview v2.1 | - | - | - |
 | Q-12 | Systems | Does the document system expose a search API? | PARTIAL | Yes for metadata. Full text not confirmed | Vendor call notes | Architect | 9 Dec | Draft reply |
-| Q-15 | Security | Application or delegated mailbox permissions? | OPEN | Security review scheduled | | Security | 11 Dec | Mailbox integration |
-| Q-16 | Security | Where must data be hosted? | ANSWERED | In-region only | Security standard s3 | | | |
-| Q-19 | Rules | Does rule H apply to non-partner accounts? | OPEN | Source doc contradicts rules v3. Likely error | | Product owner | 9 Dec | Cleansing logic |
-| Q-21 | UAT | Who signs off? | ANSWERED | Ops manager and risk partner | Charter | | | |
-| Q-23 | Operations | Who reviews AI drafts in stage 1? | ANSWERED | Existing team, 100% review | Workshop 4 | | | |
+| Q-15 | Security | Application or delegated mailbox permissions? | OPEN | Security review scheduled | - | Security | 11 Dec | Mailbox integration |
+| Q-16 | Security | Where must data be hosted? | ANSWERED | In-region only | Security standard s3 | - | - | - |
+| Q-19 | Rules | Does rule H apply to non-partner accounts? | OPEN | Source doc contradicts rules v3. Likely error | - | Product owner | 9 Dec | Cleansing logic |
+| Q-21 | UAT | Who signs off? | ANSWERED | Ops manager and risk partner | Charter | - | - | - |
+| Q-23 | Operations | Who reviews AI drafts in stage 1? | ANSWERED | Existing team, 100% review | Workshop 4 | - | - | - |
 
 12 of 24 rows shown.
 
