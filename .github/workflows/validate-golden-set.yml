@@ -1,0 +1,65 @@
+name: Validate golden set
+
+on:
+  pull_request:
+    paths:
+      - 'evals/*.csv'
+      - '.github/workflows/validate-golden-set.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'evals/*.csv'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate schema and rows
+        run: |
+          node <<'EOF'
+          const fs = require('fs');
+          const file = 'evals/golden-set-sample.csv';
+          const expected = ['case_id','slice','intent','channel','input','context','expected_behaviour','must_include','must_not_include','expected_tool_calls','expected_outcome','source','owner','added'];
+          const slices = ['typical','edge','ambiguous','adversarial','out_of_scope','multilingual_or_noisy'];
+          const required = ['case_id','slice','input','expected_behaviour','owner','added'];
+          const parse = (line) => {
+            const out = []; let cell = ''; let quoted = false;
+            for (let i = 0; i < line.length; i += 1) {
+              const ch = line[i];
+              if (quoted) {
+                if (ch === '"' && line[i + 1] === '"') { cell += '"'; i += 1; }
+                else if (ch === '"') quoted = false;
+                else cell += ch;
+              } else if (ch === '"') quoted = true;
+              else if (ch === ',') { out.push(cell); cell = ''; }
+              else cell += ch;
+            }
+            out.push(cell);
+            return out;
+          };
+          const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/).filter((l) => l.trim() !== '');
+          let problems = 0;
+          const fail = (row, message) => { console.log('FAIL row ' + row + ': ' + message); problems += 1; };
+          const header = parse(lines[0]);
+          if (header.join(',') !== expected.join(',')) fail(1, 'header does not match the schema');
+          const seen = new Set();
+          lines.slice(1).forEach((line, index) => {
+            const row = index + 2;
+            const cells = parse(line);
+            if (cells.length !== expected.length) { fail(row, 'expected ' + expected.length + ' columns, found ' + cells.length); return; }
+            const record = Object.fromEntries(expected.map((name, i) => [name, cells[i].trim()]));
+            for (const name of required) if (!record[name]) fail(row, name + ' is empty');
+            if (!/^[A-Z]+-[0-9]{3}$/.test(record.case_id)) fail(row, 'case_id must look like ABC-001');
+            if (seen.has(record.case_id)) fail(row, 'duplicate case_id ' + record.case_id);
+            seen.add(record.case_id);
+            if (!slices.includes(record.slice)) fail(row, 'unknown slice ' + record.slice);
+            if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(record.added)) fail(row, 'added must be YYYY-MM-DD');
+          });
+          console.log((lines.length - 1) + ' cases checked, ' + problems + ' problems');
+          process.exit(problems ? 1 : 0);
+          EOF
