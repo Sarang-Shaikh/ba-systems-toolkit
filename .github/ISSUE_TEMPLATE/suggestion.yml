@@ -1,0 +1,26 @@
+name: Suggest a resource or improvement
+description: Propose a new file, section or worked example
+title: "[Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What is missing or could be better?
+      description: Describe the gap in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Where would you use it?
+      description: The project type or situation. No client or employer names.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example or reference
+      description: A link or a short sketch of what good looks like.
+    validations:
+      required: false

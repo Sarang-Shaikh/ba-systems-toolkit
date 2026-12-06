@@ -1,0 +1,24 @@
+name: Report an error
+description: A wrong figure, broken link, unclear sentence or outdated fact
+title: "[Correction] "
+labels: ["documentation"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      description: Path of the file, for example templates/uat-pack.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix
+    validations:
+      required: false
