@@ -1,5 +1,6 @@
 # :toolbox: BA and Systems Toolkit
 
+[![Docs check](https://github.com/Sarang-Shaikh/ba-systems-toolkit/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/ba-systems-toolkit/actions/workflows/docs-check.yml)
 ![Status](https://img.shields.io/badge/status-active-0F766E?style=flat-square)
 ![Resources](https://img.shields.io/badge/resources-24-2563EB?style=flat-square)
 ![Evals](https://img.shields.io/badge/evals-9%20files-7C3AED?style=flat-square)
