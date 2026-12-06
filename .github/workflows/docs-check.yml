@@ -1,0 +1,55 @@
+name: Docs check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check markdown files
+        run: |
+          node <<'EOF'
+          const fs = require('fs');
+          const path = require('path');
+          const fence = String.fromCharCode(96).repeat(3);
+          const files = [];
+          const walk = (dir) => {
+            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+              if (entry.name === '.git' || entry.name === 'node_modules') continue;
+              const full = path.join(dir, entry.name);
+              if (entry.isDirectory()) walk(full);
+              else if (full.endsWith('.md')) files.push(full);
+            }
+          };
+          walk('.');
+          let problems = 0;
+          const fail = (file, message) => { console.log('FAIL ' + file + ': ' + message); problems += 1; };
+          for (const file of files) {
+            const text = fs.readFileSync(file, 'utf8');
+            const parts = text.split(fence);
+            if (parts.length % 2 === 0) fail(file, 'unbalanced code fence');
+            const body = parts.filter((part, index) => index % 2 === 0).join(' ');
+            if (/[|][ ]+[|]/.test(body)) fail(file, 'blank table cell');
+            if (body.includes('TO' + 'DO')) fail(file, 'unfinished marker');
+            let at = body.indexOf('](');
+            while (at !== -1) {
+              const end = body.indexOf(')', at);
+              const link = body.slice(at + 2, end).split('#')[0].split(' ')[0];
+              if (link && !/^[a-z]+:/i.test(link)) {
+                const target = path.join(path.dirname(file), decodeURI(link));
+                if (!fs.existsSync(target)) fail(file, 'broken link ' + link);
+              }
+              at = body.indexOf('](', at + 2);
+            }
+          }
+          console.log(files.length + ' files checked, ' + problems + ' problems');
+          process.exit(problems ? 1 : 0);
+          EOF
