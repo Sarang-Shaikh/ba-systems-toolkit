@@ -13,6 +13,7 @@ A working library for Technical Business and Systems Analysts on platform, payme
 | I need to | Open |
 |---|---|
 | Write requirements for an AI feature | [Acceptance criteria for AI](evals/acceptance-criteria-for-ai.md) |
+| Learn evals from scratch | [BA evals kit](evals/ba-evals-kit/README.md) |
 | Build a test set for an LLM | [Eval set design](evals/eval-set-design.md), then [Eval test cases](evals/eval-test-cases.md) |
 | Specify a WhatsApp product | [WhatsApp Business Platform requirements](guides/whatsapp-business-platform-requirements.md) |
 | Choose between Zapier, n8n and Airtable | [Tool selection](automation/tool-selection.md) |
@@ -33,6 +34,7 @@ A working library for Technical Business and Systems Analysts on platform, payme
 | [Agent eval](evals/agent-eval.md) | 7 metrics, trajectory rules, write-back constraints, review gates |
 | [Acceptance criteria for AI](evals/acceptance-criteria-for-ai.md) | Pattern, 12 worked criteria, definition of ready and done |
 | [Red team checklist](evals/red-team-checklist.md) | 30 probes in 6 groups, including indirect prompt injection |
+| [BA evals kit](evals/ba-evals-kit/README.md) | Starter kit for BAs new to evals: glossary, 4-week plan, method, templates, a 20-case worked example, bad vs good pairs, rubric library |
 
 ## :clipboard: templates/ (10)
 

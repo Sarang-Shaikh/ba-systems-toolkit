@@ -18,6 +18,7 @@ Classic requirements say: given X, the system returns Y. AI requirements say: gi
 | [Agent eval](agent-eval.md) | Test tool use and multi-step tasks | 7 metrics, trajectory checks |
 | [Acceptance criteria for AI](acceptance-criteria-for-ai.md) | Write stories for probabilistic behaviour | 12 worked criteria |
 | [Red team checklist](red-team-checklist.md) | Probe for prompt injection and unsafe output | 30 probes in 6 groups |
+| [BA evals kit](ba-evals-kit/README.md) | Learn evals from scratch and copy a full worked example | Study plan, method, 5 templates, 20 cases, 4 pass or fail rubrics |
 
 ## The 6 eval types
 

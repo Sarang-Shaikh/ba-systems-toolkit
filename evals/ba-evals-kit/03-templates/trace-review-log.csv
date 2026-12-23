@@ -1,0 +1,4 @@
+trace_id,date,customer_message,bot_reply,what_went_wrong,what_the_source_says,failure_mode,pass_fail,reviewer
+T-001,,,,,,,,
+T-002,,,,,,,,
+T-003,,,,,,,,

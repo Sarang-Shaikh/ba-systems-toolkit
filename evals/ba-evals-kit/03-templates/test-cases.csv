@@ -1,0 +1,4 @@
+id,failure_mode,input,setup,expected_behaviour,reference_answer,grader,pass_rule,priority,trials
+XXX-01,,,,,,code / judge / human,,high / medium / low,5
+XXX-02,,,,,,,,,5
+XXX-03,,,,,,,,,5
