@@ -64,6 +64,15 @@ A working library for Technical Business and Systems Analysts on platform, payme
 |---|---|
 | [WhatsApp Business Platform requirements](guides/whatsapp-business-platform-requirements.md) | Platform rules, integration checklist, event-to-template mapping, metrics |
 
+## :computer: Code and articles
+
+| Item | What it is |
+|---|---|
+| [Eval scoring tool](evals/tools/README.md) | Python script that scores an eval run against per-slice pass bars and returns ship or fix, with the margin of error. 5 unit tests, no dependencies |
+| [Acceptance criteria for systems that are sometimes wrong](articles/acceptance-criteria-for-systems-that-are-sometimes-wrong.md) | Article: how to write requirements a tester can fail when the system is probabilistic |
+
+[![Tests](https://github.com/Sarang-Shaikh/ba-systems-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/Sarang-Shaikh/ba-systems-toolkit/actions/workflows/tests.yml)
+
 ## Ground rules
 
 1. **Specs say what, not how.** Business rules, data and outcomes. Design belongs to the build team.
